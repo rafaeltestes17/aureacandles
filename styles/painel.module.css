@@ -1,0 +1,272 @@
+/* Container geral */
+.container {
+  max-width: 1920px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header com logo e título */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.logo {
+  max-width: 80px;
+  height: auto;
+}
+
+/* Título */
+.title {
+  font-size: 2rem;
+  color: #6b0a3b;
+  margin: 0;
+}
+
+/* === FILTROS === */
+.filtros {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.inputFiltro {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  width: 250px;
+  max-width: 100%;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+.inputFiltro:focus {
+  border-color: #6b0a3b;
+  box-shadow: 0 0 0 2px rgba(107, 10, 59, 0.2);
+  outline: none;
+}
+
+.selectFiltro {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: white;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: border-color 0.2s;
+  width: 200px;
+  max-width: 100%;
+}
+
+.selectFiltro:focus {
+  border-color: #6b0a3b;
+  box-shadow: 0 0 0 2px rgba(107, 10, 59, 0.2);
+  outline: none;
+}
+
+/* Formulário */
+.form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.formGroup label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.input, .select {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  word-wrap: break-word;
+  word-break: break-word;
+  white-space: normal;
+}
+
+.input:focus, .select:focus {
+  border-color: #6b0a3b;
+  box-shadow: 0 0 0 2px rgba(0, 112, 243, 0.2);
+  outline: none;
+}
+
+.button {
+  padding: 12px 20px;
+  background-color: #6b0a3b;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 0px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  grid-column: 1/-1;
+}
+
+.button:hover {
+  background-color: #6b0a3b;
+  transform: translateY(-1px);
+}
+
+/* Tabela desktop */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tableHeadRow {
+  background-color: #f5f5f5;
+}
+
+.tableHeadCell, .tableCell {
+  padding: 12px 15px;
+  border: 1px solid #eee;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.tableRow:nth-child(even) {
+  background-color: #fafafa;
+}
+
+/* --- Quebra de texto longa nas tabelas --- */
+.tableCell {
+  word-wrap: break-word;
+  word-break: break-word;
+  white-space: normal;
+  max-width: 180px;
+  overflow-wrap: break-word;
+}
+
+/* Botões de ação */
+.edit {
+  background-color: #6b0a3b;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 0px;
+  cursor: pointer;
+  margin-right: 5px;
+  transition: background-color 0.2s;
+}
+
+.edit:hover {
+  background-color: #6b0a3b;
+}
+
+.delete {
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  border: none;
+  padding: 6px 12px;
+  border-radius: 0px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.delete:hover {
+  background-color: #c82333;
+}
+
+/* === Responsividade mobile === */
+@media (max-width: 768px) {
+  .filtros {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .inputFiltro, .selectFiltro {
+    width: 100%;
+  }
+
+  .table {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .tableHeadRow {
+    display: none;
+  }
+
+  .tableRow {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    padding: 15px;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+
+  .tableCell {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 8px 0;
+    border: none;
+    font-size: 0.95rem;
+    max-width: 100%;
+    word-wrap: break-word;
+    word-break: break-word;
+    white-space: normal;
+    gap: 10px;
+  }
+
+  .tableCell::before {
+    content: attr(data-label);
+    flex-shrink: 0;
+    min-width: 120px;
+    font-weight: 600;
+    color: #555;
+    margin-right: 10px;
+    white-space: nowrap;
+    text-align: left;
+  }
+
+  /* 🔧 Botões ajustados — mesmo tamanho e alinhamento */
+  .tableCell:last-child {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .edit, .delete {
+    flex: 1;
+    text-align: center;
+    padding: 8px 10px;
+    font-size: 0.9rem;
+    width: 48%;
+    height: 36px;
+    margin: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
